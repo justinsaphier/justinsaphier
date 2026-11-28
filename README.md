@@ -1,6 +1,6 @@
 # Justin Saphier
 
-Finance + Computer Science at Tulane University (May 2027). I build AI tools for investing workflows: automation that turns portfolio data into decisions and reports.
+Computer Science + Finance at Tulane University (May 2027). I build AI tools for investing workflows: automation that turns portfolio data into decisions and reports.
 
 ## Projects
 
