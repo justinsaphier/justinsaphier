@@ -1,6 +1,6 @@
 # Justin Saphier
 
-Computer Science + Finance at Tulane University (May 2027). I build AI tools for investing workflows: automation that turns portfolio data into decisions and reports.
+Finance + Computer Science at Tulane University (May 2027). I build AI tools for investing workflows: automation that turns portfolio data into decisions and reports.
 
 ## Projects
 
@@ -8,7 +8,7 @@ Computer Science + Finance at Tulane University (May 2027). I build AI tools for
 A fantasy-sports-style stock-picking league. Players snake-draft a sector-balanced roster, commit each month to long or short calls (plus one 2x-levered pick), and are scored on real closing prices. Two-role authentication, full CRUD, and a scheduled market-data ingestion job so the live app never depends on an external API.
 
 **[AI-Powered Investment Tracker](https://justinsaphier.github.io/investments.html)** · Node.js · MongoDB · GitHub Actions · Render
-Real-time portfolio tracking with cross-device sync and automated daily portfolio-summary emails and alerts. [Code](https://github.com/justinsaphier/justinsaphier.github.io)
+Real-time portfolio tracking with cross-device sync and automated daily portfolio-summary emails and alerts. **[Try the live demo](https://justinsaphier.github.io/investments.html?demo=1)** (no account needed) · [Code](https://github.com/justinsaphier/justinsaphier.github.io)
 
 **Cue Club** · React Native · Anthropic API · TMDB · Watchmode · Railway
 A social TV and movie discovery app with AI "what to know" summaries, group watch rooms, shared ratings, and streaming availability through a proxy server. Public link coming soon.
